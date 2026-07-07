@@ -1,37 +1,27 @@
-# MatheusSZR-MatheusSZR
-# 👋 Olá, eu sou o Matheus!
+# 👋 Hi, I'm Matheus Rodrigues
 
-💻 **Estudante de Ciência da Computação**  
-🚀 Desenvolvimento focado em **Java, HTML, CSS e Análise de Dados**  
-📊 Experiência com **Power BI**, **Power Apps** e mineração de dados  
+🎓 Computer Science student passionate about technology, software quality, and continuous learning.
 
----
+💼 Currently working as a **QA Intern (Software Testing)**, gaining hands-on experience with test execution, bug reporting, software validation, and quality assurance processes.
 
-## 🛠️ Tecnologias e Ferramentas
-- **Linguagens:** Java, Python, JavaScript  
-- **Front-end:** HTML, CSS  
-- **Data & BI:** Power BI, Power Apps, SQL  
-- **Outros:** Git, GitHub  
+📊 I also have experience with **Data Analysis**, creating dashboards in **Power BI**, working with **SQL**, and transforming data into meaningful insights.
 
----
+💻 I'm constantly improving my skills in:
 
-## 📌 Atualmente estudando
-- Programação Java  
-- Desenvolvimento Front-end (HTML/CSS)  
-- Projetos de dados e indicadores  
-- Boas práticas de versionamento
-- Analista de alto desempenho
+* Java
+* SQL
+* HTML & CSS
+* Software Testing (QA)
+* Git & GitHub
+* Jira
+* Confluence
+* Power BI
 
----
+🚀 My goal is to grow as a Software Engineer, QA Engineer, and technology professional, always focused on delivering high-quality solutions with excellence and purpose.
 
-## 📈 Objetivos
-- Evoluir como desenvolvedor  
-- Criar um portfólio sólido com projetos funcionais  
-- Conseguir oportunidades melhores na área de tecnologia  
-- Honrar a Deus com meu trabalho e crescimento
+## 📫 Contact
 
----
+* LinkedIn: *(add your profile link here)*
+* Email: *(add your email here)*
 
-## 📫 Contato
-- **E-mail:** matheusdesouzarodrigues34@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/matheus-rodrigues-601930231/
+> "Commit your work to the Lord, and your plans will be established." – Proverbs 16:3
