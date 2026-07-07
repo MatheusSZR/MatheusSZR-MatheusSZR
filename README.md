@@ -18,10 +18,3 @@
 * Power BI
 
 🚀 My goal is to grow as a Software Engineer, QA Engineer, and technology professional, always focused on delivering high-quality solutions with excellence and purpose.
-
-## 📫 Contact
-
-* LinkedIn: *(add your profile link here)*
-* Email: *(add your email here)*
-
-> "Commit your work to the Lord, and your plans will be established." – Proverbs 16:3
